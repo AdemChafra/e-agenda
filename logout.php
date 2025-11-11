@@ -1,0 +1,10 @@
+<?php
+session_start();
+session_unset(); // Clear all session variables
+session_destroy(); // Destroy the session
+header("Location: login.php"); // Redirect to login page
+exit();
+?>
+<form action="logout.php" method="post">
+    <button type="submit">Logout</button>
+</form>
